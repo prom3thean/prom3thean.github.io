@@ -39,6 +39,10 @@ export default defineConfig(
                   {
                     text : 'War',
                     link : '/writeups/vulnyx/war.md'
+                  },
+                  {
+                    text : 'Store',
+                    link : '/writeups/vulnyx/store.md'
                   }
                 ]
               }
