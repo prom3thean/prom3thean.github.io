@@ -6,6 +6,7 @@ export default defineConfig(
       title: "Prom3thean",
       description: "Writeups & Notes",
       srcDir: 'src',
+      base : '/',
       cleanUrls : true ,
       themeConfig: {
         // https://vitepress.dev/reference/default-theme-config
@@ -37,7 +38,7 @@ export default defineConfig(
                 items : [
                   {
                     text : 'War',
-                    link : 'writeups/vulnyx/war.md'
+                    link : '/writeups/vulnyx/war.md'
                   }
                 ]
               }
