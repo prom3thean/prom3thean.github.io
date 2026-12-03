@@ -17,6 +17,9 @@ export default defineConfig(
         socialLinks: [
           { icon: 'github', link: 'https://github.com/prom3thean' }
         ],
+        search: {
+          provider: 'local'
+        },
         sidebar: [
           {
             text: 'Writeups',
@@ -33,7 +36,7 @@ export default defineConfig(
                 ] 
               },
               { 
-                text: 'Vulnyx.com', 
+                text: 'vulnyx.com', 
                 collapsed : true,
                 items : [
                   {
@@ -43,6 +46,16 @@ export default defineConfig(
                   {
                     text : 'Store',
                     link : '/writeups/vulnyx/store.md'
+                  }
+                ]
+              },
+              {
+                text: 'hacksmater.org',
+                collapsed : true,
+                items: [
+                  {
+                    text : 'Aftermath',
+                    link : '/writeups/hacksmarter/aftermath.md'
                   }
                 ]
               }

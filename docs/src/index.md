@@ -8,8 +8,10 @@ A collection of security writeups, technical notes, and experiments.
 
 | Machine | Platform | Focus |
 |:---|:---|:---|
-| [Cap](/writeups/htb/cap) | Hack The Box | Linux, IDOR, Capabilities |
-| [War](/writeups/vulnyx/war) | Vulnyx | Windows Privilege Escalation |
+| [Aftermath](/writeups/hacksmarter/aftermath) | hacksmarter.org | SMTP, Roundcube,Sudo |
+| [Cap](/writeups/htb/cap) | Hack The Box | IDOR, Wireshark, Capabilities |
+| [War](/writeups/vulnyx/war) | Vulnyx | Tomcat, SeImpersonatePrivilege |
+
 
 ## Explore
 
