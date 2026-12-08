@@ -8,6 +8,7 @@ A collection of security writeups, technical notes, and experiments.
 
 | Machine | Platform | Focus |
 |:---|:---|:---|
+| [Casino](/writeups/hacksmarter/casino) | hacksmarter.org | SSTI, Weak Permissions, adm |
 | [Aftermath](/writeups/hacksmarter/aftermath) | hacksmarter.org | SMTP, Roundcube,Sudo |
 | [Cap](/writeups/htb/cap) | Hack The Box | IDOR, Wireshark, Capabilities |
 | [War](/writeups/vulnyx/war) | Vulnyx | Tomcat, SeImpersonatePrivilege |

@@ -56,6 +56,10 @@ export default defineConfig(
                   {
                     text : 'Aftermath',
                     link : '/writeups/hacksmarter/aftermath.md'
+                  },
+                  {
+                    text : 'Casino',
+                    link : '/writeups/hacksmarter/casino.md'
                   }
                 ]
               }
