@@ -1,3 +1,24 @@
+---
+
+title: "HackSmarter Casino Writeup | Prom3thean"
+description: "A HackSmarter Casino walkthrough covering Flask SSTI exploitation, remote code execution, SSH private key exposure, credential discovery, and Linux privilege escalation."
+head:
+
+- - meta
+  - property: og:type
+    content: article
+- - meta
+  - property: og:site_name
+    content: Prom3thean
+- - meta
+  - property: og:title
+    content: "HackSmarter Casino Writeup | Prom3thean"
+- - meta
+  - property: og:description
+    content: "A walkthrough covering Flask SSTI, remote code execution, SSH key exposure, credential discovery, and Linux privilege escalation."
+
+---
+
 # Casino - HackSmater.org
 
 ## Recon

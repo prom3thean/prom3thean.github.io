@@ -1,3 +1,21 @@
+---
+title: "HTB Cap Writeup | Prom3thean"
+description: "A Hack The Box Cap walkthrough covering IDOR exploitation, FTP packet analysis, credential discovery, and Linux privilege escalation."
+head:
+  - - meta
+    - property: og:type
+      content: article
+  - - meta
+    - property: og:site_name
+      content: Prom3thean
+  - - meta
+    - property: og:title
+      content: "HTB Cap Writeup | Prom3thean"
+  - - meta
+    - property: og:description
+      content: "A walkthrough covering IDOR, FTP packet analysis, credential discovery, and Linux privilege escalation."
+---
+
 # Cap - HTB
 
 > Cap is a easy difficulty linux box hosting a security dashboard website. 

@@ -4,10 +4,47 @@ import { defineConfig } from 'vitepress'
 export default defineConfig(
   {
       title: "Prom3thean",
-      description: "Writeups & Notes",
+      description: "Cybersecurity writeups & notes, Practical cybersecurity writeups, penetration testing walkthroughs, CTF challenges, Vulnyx, Hack The Box, HackSmarter, TryHackMe, and hands-on security learning notes",
+      sitemap: {
+        hostname: 'https://prom3thean.github.io',
+      },
+      lastUpdated : true ,
       srcDir: 'src',
       base : '/',
       cleanUrls : true ,
+      head: [
+        // Cloudflare analytics
+        [
+          'script',
+          {
+            defer: '',
+            src: 'https://static.cloudflareinsights.com/beacon.min.js',
+            'data-cf-beacon': '{"token":"34d89ab389d745c89d6826a0020522e8"}'
+          }
+        ],
+        // Google Search Console
+        [
+          'meta', {
+            name : "google-site-verification",
+            content : "1VPCXJwriQ1tx1GhzbalS4WEBoZMRDY76xHO-1vwdVU"
+          }
+        ],
+        ['meta', {
+          property: 'og:type',
+          content: 'website'
+        }],
+
+        ['meta', {
+          property: 'og:site_name',
+          content: 'Prom3thean'
+        }],
+
+        // ['meta', {
+        //   property: 'og:image',
+        //   content: 'https://prom3thean.github.io/og-image.png'
+        // }],
+
+        ],
       themeConfig: {
         // https://vitepress.dev/reference/default-theme-config
         nav: [
@@ -19,6 +56,9 @@ export default defineConfig(
         ],
         search: {
           provider: 'local'
+        },
+        outline : {
+          level : [2,3]
         },
         sidebar: [
           {
@@ -32,6 +72,10 @@ export default defineConfig(
                   {
                     text : 'Cap',
                     link : '/writeups/htb/cap.md'
+                  },
+                  {
+                    text : 'Enigma',
+                    link : '/writeups/htb/enigma.md'
                   }
                 ] 
               },
@@ -68,14 +112,8 @@ export default defineConfig(
         ]
       }
     }
-)
 
-
-
-
-
-
-
+  )
         // footer: {
     //   message: 'Exploring the world of cybersecurity.',
     //   copyright: 'Copyright © 2026'

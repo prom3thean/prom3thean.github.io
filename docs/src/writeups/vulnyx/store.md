@@ -1,3 +1,24 @@
+---
+
+title: "Vulnyx Store Writeup | Prom3thean"
+description: "A Vulnyx Store walkthrough covering IIS directory enumeration, unrestricted ASPX file upload, reverse shell exploitation, SeImpersonatePrivilege abuse, and SYSTEM privilege escalation using GodPotato."
+head:
+
+- - meta
+  - property: og:type
+    content: article
+- - meta
+  - property: og:site_name
+    content: Prom3thean
+- - meta
+  - property: og:title
+    content: "Vulnyx Store Writeup | Prom3thean"
+- - meta
+  - property: og:description
+    content: "A walkthrough covering IIS enumeration, ASPX file upload exploitation, SeImpersonatePrivilege abuse, and SYSTEM escalation using GodPotato."
+
+---
+
 # Store - vulnyx.com
 
 ![banner](assets/store/image.png)
@@ -57,7 +78,7 @@ SMB         192.168.8.197   445    STORE            [-] Store\guest: STATUS_ACCO
 SMB anonymous and guest access are disabled. So i started to enumerate the web server.
 
 
-## HTTP - IIS Web Server
+### HTTP - IIS Web Server
 
 ![](assets/store/file-20261201090851995.png)
 

@@ -1,3 +1,24 @@
+---
+
+title: "HackSmarter Aftermath Writeup | Prom3thean"
+description: "A HackSmarter Aftermath walkthrough covering SMTP user enumeration, Roundcube password spraying, CVE-2025-49113 post-authentication RCE, and Linux privilege escalation through misconfigured sudo permissions."
+head:
+
+- - meta
+  - property: og:type
+    content: article
+- - meta
+  - property: og:site_name
+    content: Prom3thean
+- - meta
+  - property: og:title
+    content: "HackSmarter Aftermath Writeup | Prom3thean"
+- - meta
+  - property: og:description
+    content: "A walkthrough covering SMTP enumeration, Roundcube password spraying, CVE-2025-49113 exploitation, and root access through sudo misconfiguration."
+    
+---
+
 # Aftermath - hacksmarter.org
 
 ## Recon
@@ -37,7 +58,7 @@ Nmap done: 1 IP address (1 host up) scanned in 258.09 seconds
 
 There is just a video playing.
 
-## gobuster
+### gobuster
 
 ```bash
 gobuster dir -u http://10.0.28.33 -w /usr/share/seclists/Discovery/Web-Content/raft-medium-directories.txt 
@@ -64,7 +85,7 @@ There is `Roundcube Webmail` instance running in `/roundcube` directory.
 
 At this point we can think of bruteforcing the login page because we have names.txt and passwords.txt .But because of csrf protection and rate limit in place it is hard to brute force this with automated tools like hydra.
 
-## SMTP
+### SMTP
 
 We can use different command such as `VRFY`, `EXPN` ,`RCPT TO` to enumerate users from a SMTP server.This can be tested with `nc` or `telnet` as shown below.
 

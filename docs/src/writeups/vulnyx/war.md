@@ -1,3 +1,24 @@
+---
+
+title: "Vulnyx War Writeup | Prom3thean"
+description: "A Vulnyx War machine walkthrough covering Tomcat exploitation and Windows privilege escalation through SeImpersonatePrivilege."
+head:
+
+- - meta
+  - property: og:type
+    content: article
+- - meta
+  - property: og:site_name
+    content: Prom3thean
+- - meta
+  - property: og:title
+    content: "Vulnyx War Writeup | Prom3thean"
+- - meta
+  - property: og:description
+    content: "A walkthrough covering Tomcat exploitation and privilege escalation through SeImpersonatePrivilege."
+
+---
+
 # War - vulnyx.com
 
 > War is a easy difficulty windows box which host tomcat with default credentials.We can gain a foothold as `local service` user by uploading war file containing a jsp reverse shell.
