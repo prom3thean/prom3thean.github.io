@@ -106,6 +106,17 @@ export default defineConfig(
                     link : '/writeups/hacksmarter/casino.md'
                   }
                 ]
+              },
+              {
+                text : 'OffSec PG',
+                collapsed : true,
+                items : [
+                    {
+                        text: "BTRSys2.1",
+                        link: "/writeups/offsecPG/BTRSys2.1"
+                    },
+
+                ]
               }
             ]
           }

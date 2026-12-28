@@ -365,7 +365,7 @@ haris@enigma:~$ cat user.txt
 
 ![](assets/enigma/file-20261224180235075.png)
 
-The `ss -tlpn` output revels that a service is listening in port 1337 locally.After inspecting `/opt` , I identified the service is `OliveTin`. The c`onfig.yaml` file revels that
+The `ss -tlpn` output revels that a service is listening in port 1337 locally.After inspecting `/opt` , I identified the service is `OliveTin`. The `config.yaml` file revels that
 
 ```bash
 haris@enigma:/opt/OliveTin/OliveTin-linux-amd64$ ls
@@ -431,7 +431,7 @@ actions:
 
 ### CVE-2026-27626
 
-However googling `OliveTin` version number revels it is affected by CVE-2026-27626 which is a OS command injection due to insufficient input validation in password type fields.  
+However googling `OliveTin` version number revels it is affected by `CVE-2026-27626` which is a OS command injection due to insufficient input validation in password type fields.  
 
 [Github Advisory](https://github.com/advisories/GHSA-49gm-hh7w-wfvf)
 
