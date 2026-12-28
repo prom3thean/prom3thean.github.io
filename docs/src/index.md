@@ -7,6 +7,7 @@
 
 | Machine | Platform | Focus |
 |:---|:---|:---|
+| [SoSimple](/writeups/offsecPG/SoSimple) | OffSec PG | WordPress , CVE-2021-4434 , SUDO misconfigurations |
 | [BTRSys2.1](/writeups/offsecPG/BTRSys2.1) | OffSec PG | Wordpress user enumeration and Exploitation, Credential Discovery |
 | [Enigma](/writeups/htb/enigma) | Hack The Box | NFS, RoundCube, OpenSTAManager, OliveTin |
 | [Casino](/writeups/hacksmarter/casino) | hacksmarter.org | SSTI, Weak Permissions, adm |

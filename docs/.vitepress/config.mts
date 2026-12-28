@@ -70,13 +70,13 @@ export default defineConfig(
                 collapsed : true,
                 items : [
                   {
+                    text : 'Enigma',
+                    link : '/writeups/htb/enigma.md'
+                  },
+                  {
                     text : 'Cap',
                     link : '/writeups/htb/cap.md'
                   },
-                  {
-                    text : 'Enigma',
-                    link : '/writeups/htb/enigma.md'
-                  }
                 ] 
               },
               { 
@@ -98,19 +98,23 @@ export default defineConfig(
                 collapsed : true,
                 items: [
                   {
+                    text : 'Casino',
+                    link : '/writeups/hacksmarter/casino.md'
+                  },
+                  {
                     text : 'Aftermath',
                     link : '/writeups/hacksmarter/aftermath.md'
                   },
-                  {
-                    text : 'Casino',
-                    link : '/writeups/hacksmarter/casino.md'
-                  }
                 ]
               },
               {
                 text : 'OffSec PG',
                 collapsed : true,
                 items : [
+                    {
+                        text: "SoSimple",
+                        link: "/writeups/offsecPG/SoSimple"
+                    },
                     {
                         text: "BTRSys2.1",
                         link: "/writeups/offsecPG/BTRSys2.1"
